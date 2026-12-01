@@ -4,6 +4,7 @@ import { z } from "zod";
 const envSchema = z.object({
     PORT: z.coerce.number().int().default(3000),
     CLIENT_URL: z.url().default("http://localhost:5173"),
+    DATABASE_URL: z.string().startsWith("postgresql://")
 });
 
 const result = envSchema.safeParse(process.env);
