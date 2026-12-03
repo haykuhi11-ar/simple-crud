@@ -19,11 +19,6 @@ const shutdown = (signal) => {
 process.on("SIGINT", () => shutdown("SIGINT"));
 process.on("SIGTERM", () => shutdown("SIGTERM"));
 
-process.on("unhandledRejection", (reason) => {
-    console.error("Unhandler rejection: ", reason);
-    server.close(() => process.exit(1));
-});
-
 process.on("uncaughtException", (error) => {
     console.error("Uncaught exeption: ", error);
     process.exit(1);
