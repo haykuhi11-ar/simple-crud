@@ -28,7 +28,7 @@ export interface ApiErrorBody {
     error: {
         code: string;
         message: string;
-        details: { filed: string; message: string }[];
+        details: { field: string; message: string }[];
     }
 }
 
@@ -44,8 +44,8 @@ export interface CreateUserInput {
 export interface UpdateUserInput {
     firstName?: string;
     lastName?: string;
-    age?: number;
     email?: string;
-    graduationYear?: number;
-    phone?: string;
+    age?: number | null;
+    graduationYear?: number | null;
+    phone?: string | null;
 }
