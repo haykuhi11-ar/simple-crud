@@ -6,13 +6,13 @@ import {
     updateUserSchema,
     userIdSchema
 } from "./user.validator.js";
-import { getUsers } from "./user.controller.js";
-import {
-    createUser,
-    deleteUser,
-    getUserById,
-    updateUser
-} from "./user.service.js";
+import { 
+    createUser, 
+    deleteUser, 
+    getUserById, 
+    getUsers, 
+    updateUser,
+ } from "./user.controller.js";
 
 export const userRouter = Router();
 

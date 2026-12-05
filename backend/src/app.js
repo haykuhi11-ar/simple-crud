@@ -15,7 +15,7 @@ app.get("/health", (req, res) => {
     res.status(200).json({status: "ok"});
 });
 
-app.use(userRouter);
+app.use("/users", userRouter);
 
 app.use(notFoundHandler);
 app.use(errorHandler);

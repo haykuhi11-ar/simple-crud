@@ -3,7 +3,7 @@ import * as userService from "./user.service.js";
 
 export const getUsers = async (req, res) => {
     const { users, meta } = await userService.listUsers(req.validated.query);
-    res.status(200).json({ success: true, data: users.meta });
+    res.status(200).json({ success: true, data: users, meta });
 }
 
 export const getUserById = async (req, res) => {
