@@ -22,7 +22,7 @@ export function UpdateUserModal({ user, onClose, onUpdated }: UpdateUserModalPro
     };
 
     return (
-        <Modal open onClose={onClose} title="Edit user">
+        <Modal open onClose={onClose} title="Edit user" size="md">
             <UserForm
                 key={user.id}
                 defaultValues={{

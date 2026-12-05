@@ -23,7 +23,7 @@ export function AddUserModal({ open, onClose, onCreated }: AddUserModalProps) {
     };
 
     return (
-        <Modal open={open} onClose={onClose} title="Add user">
+        <Modal open={open} onClose={onClose} title="Add user" size="md">
             <UserForm
                 defaultValues={emptyUserForm}
                 submitLabel="Save user"
